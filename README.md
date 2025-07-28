@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá, eu sou Rodrigo Emílio Ferreira Neves 👋
 
-<!--
-**Rodrigo-EF-Neves/rodrigo-ef-neves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor apaixonado por tecnologia, sempre buscando aprimorar conhecimentos e contribuir para projetos inovadores.
 
-Here are some ideas to get you started:
+## 💻 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Graduado em **Análise e Desenvolvimento de Sistemas**
+- 👨‍💻 Foco em desenvolvimento web e soluções criativas
+- 🤝 Trabalho em equipe e comunicação são meus pontos fortes
+
+## 🚀 Habilidades
+
+- **Front-end:** HTML, CSS, JavaScript, Angular
+- **Back-end:** C#
+- **Banco de Dados:** MySQL
+- **Soft Skills:** Comunicação, trabalho em equipe
+
+## 📫 Contato
+
+- [LinkedIn](https://www.linkedin.com/in/rodrigo-em%C3%ADlio-ferreira-neves-01ab58210/)
+
+---
+
+⭐ Sempre buscando aprender e crescer na área de desenvolvimento!
