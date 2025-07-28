@@ -5,14 +5,14 @@ Desenvolvedor apaixonado por tecnologia, sempre buscando aprimorar conhecimentos
 ## 💻 Sobre mim
 
 - 🎓 Graduado em **Análise e Desenvolvimento de Sistemas**
-- 👨‍💻 Foco em desenvolvimento web e soluções criativas
-- 🤝 Trabalho em equipe e comunicação são meus pontos fortes
+- 👨‍💻 Foco em desenvolvimento web
+- 🤝 Trabalho em equipe, adaptabilidade e comunicação são meus pontos fortes
 
 ## 🚀 Habilidades
 
 - **Front-end:** HTML, CSS, JavaScript, Angular
 - **Back-end:** C#
-- **Banco de Dados:** MySQL
+- **Banco de Dados:** MySQL, SQL Server e Oracle
 - **Soft Skills:** Comunicação, trabalho em equipe
 
 ## 📫 Contato
