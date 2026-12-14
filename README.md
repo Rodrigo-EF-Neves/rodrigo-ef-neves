@@ -10,10 +10,10 @@ Desenvolvedor apaixonado por tecnologia, sempre buscando aprimorar conhecimentos
 
 ## 🚀 Habilidades
 
-- **Front-end:** HTML, CSS, JavaScript, Angular
+- **Front-end:** HTML, CSS, JavaScript, Angular, TypeScript
 - **Back-end:** C#
+- **IA:** Claude Code, Cursor, OpenCode, Spec Driven Development
 - **Banco de Dados:** MySQL, SQL Server e Oracle
-- **Soft Skills:** Comunicação, trabalho em equipe
 
 ## 📫 Contato
 
